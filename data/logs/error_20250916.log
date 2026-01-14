@@ -1,0 +1,6 @@
+[2025-09-16 12:04:55] ERROR: API连接测试失败：400 {"request_id":"bc19ecd2-85b4-49c5-bc8c-ab42bd45a473","code":"InvalidParameter","message":"<400> InternalError.Algo.InvalidParameter: Either \"prompt\" or \"messages\" must exist and cannot both be none"}
+[2025-09-16 12:07:03] ERROR: API连接测试失败：400 {"request_id":"601485ec-a9ae-4cd2-9b7b-ada0b1b04675","code":"InvalidParameter","message":"<400> InternalError.Algo.InvalidParameter: Either \"prompt\" or \"messages\" must exist and cannot both be none"}
+[2025-09-16 12:11:04] ERROR: 平台兼容性测试失败: type object 'MessageProcessor' has no attribute 'log_warning'
+[2025-09-16 12:49:39] ERROR: API调用失败：404 
+[2025-09-16 12:59:09] ERROR: API调用失败：404 
+[2025-09-16 16:25:45] ERROR: API连接测试失败：404 

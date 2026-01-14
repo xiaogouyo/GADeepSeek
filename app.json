@@ -1,0 +1,28 @@
+{
+    "name": "GADeepSeek AI插件",
+    "author": "雪落夕汐",
+    "namespace": "GADeepSeek",
+    "info": "基于阿里百炼 API的智能聊天机器人插件",
+    "priority": 10000,
+    "svn": 1,
+    "compatible_svn": 100,
+    "message_mode": "olivos_string",
+    "support": [
+        {
+            "sdk": "onebot",
+            "platform": "qq",
+            "model": "all"
+        },
+        {
+            "sdk" : "all",
+            "platform" : "all",
+            "model" : "all"
+        }
+    ],
+    "menu_config": [
+        {
+            "title": "AI设置",
+            "event": "ai_settings"
+        }
+    ]
+}

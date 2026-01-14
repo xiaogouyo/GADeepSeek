@@ -1,0 +1,13 @@
+[2025-09-12 13:42:16] ERROR: API调用失败：401 {"error":{"message":"Incorrect API key provided. ","type":"invalid_request_error","param":null,"code":"invalid_api_key"},"request_id":"47d8c06d-d1ed-94a4-b29c-0058a331f848"}
+[2025-09-12 13:45:00] ERROR: API调用失败：401 {"error":{"message":"Incorrect API key provided. ","type":"invalid_request_error","param":null,"code":"invalid_api_key"},"request_id":"669fdb88-345d-9ec8-9caf-0ace21bbbe54"}
+[2025-09-12 13:45:42] ERROR: API连接测试失败：404 
+[2025-09-12 13:49:05] ERROR: API连接测试失败：404 
+[2025-09-12 13:49:59] ERROR: API连接测试失败：404 
+[2025-09-12 13:51:29] ERROR: API连接测试失败：404 
+[2025-09-12 13:53:52] ERROR: API连接测试失败：404 
+[2025-09-12 13:55:08] ERROR: API连接测试失败：404 
+[2025-09-12 13:55:22] ERROR: API调用失败：404 
+[2025-09-12 13:56:13] ERROR: API调用失败：404 
+[2025-09-12 13:58:27] ERROR: API调用失败：400 {"request_id":"fff78b05-60e2-4ad5-a8df-b8146aaf9144","code":"InvalidParameter","message":"url error, please check url！"}
+[2025-09-12 14:01:19] ERROR: API调用失败：400 {"request_id":"b300a38b-e95b-4c8a-be65-6bb3a09cfa8e","code":"InvalidParameter","message":"url error, please check url！"}
+[2025-09-12 14:02:10] ERROR: API连接测试失败：400 {"request_id":"f1b24f8c-69ba-4b78-b92b-d024466fe2fd","code":"InvalidParameter","message":"<400> InternalError.Algo.InvalidParameter: Either \"prompt\" or \"messages\" must exist and cannot both be none"}

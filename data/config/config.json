@@ -1,0 +1,37 @@
+{
+  "api_key": "sk-b3545184978a4669a4528fcd540bcff5",
+  "api_endpoint": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+  "default_model": "qwen-flash",
+  "max_history": 5,
+  "max_tokens": 1000,
+  "temperature": 0.7,
+  "enable_group": true,
+  "enable_private": true,
+  "Administrator_prompts": true,
+  "private": false,
+  "partition": true,
+  "enable_search": true,
+  "search_strategy": "max",
+  "allow_group_admins": true,
+  "master": [
+    "2450532838"
+  ],
+  "keywords": [
+    ""
+  ],
+  "Keyword_retain": false,
+  "Think_deep": false,
+  "ignore_keywords": [
+    "[/ .。].*[a-zA-Z]+.*"
+  ],
+  "global_prompts": "",
+  "persona": "",
+  "private_user": [
+    "2450532838"
+  ],
+  "private_group": [
+    ""
+  ],
+  "enable_search_extension": true,
+  "enable_source": true
+}
